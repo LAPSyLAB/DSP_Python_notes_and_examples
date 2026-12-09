@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="800" height="490" font-family="'STIX Two Text', STIXGeneral, 'Latin Modern Roman', 'CMU Serif', 'Cambria Math', Cambria, 'Times New Roman', serif" font-size="22">
+  <defs>
+    <marker id="pc" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+    <marker id="pr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d62828"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="490" fill="#ffffff"/>
+
+  <!-- ===== Zgoraj: najprej sistem, nato utežena vsota izhodov ===== -->
+  <g fill="none" stroke-width="2">
+    <!-- veja 1 -->
+    <line x1="30" y1="70" x2="180" y2="70" stroke="#222" marker-end="url(#pc)"/>
+    <rect x="180" y="40" width="130" height="60" stroke="#222" stroke-width="2.5"/>
+    <line x1="310" y1="70" x2="453" y2="70" stroke="#222" marker-end="url(#pc)"/>
+    <!-- veja 2 -->
+    <line x1="30" y1="165" x2="180" y2="165" stroke="#222" marker-end="url(#pc)"/>
+    <rect x="180" y="135" width="130" height="60" stroke="#222" stroke-width="2.5"/>
+    <line x1="310" y1="165" x2="453" y2="165" stroke="#222" marker-end="url(#pc)"/>
+
+    <!-- množilnika -->
+    <g stroke="#d62828">
+      <circle cx="465" cy="70" r="12"/>
+      <path d="M456.5,61.5 L473.5,78.5 M473.5,61.5 L456.5,78.5"/>
+      <line x1="465" y1="22" x2="465" y2="58" marker-end="url(#pr)"/>
+      <circle cx="465" cy="165" r="12"/>
+      <path d="M456.5,156.5 L473.5,173.5 M473.5,156.5 L456.5,173.5"/>
+      <line x1="465" y1="213" x2="465" y2="177" marker-end="url(#pr)"/>
+      <!-- do seštevalnika -->
+      <polyline points="477,70 575,70 575,105" marker-end="url(#pr)"/>
+      <polyline points="477,165 575,165 575,129" marker-end="url(#pr)"/>
+      <circle cx="575" cy="117" r="12"/>
+      <path d="M563,117 L587,117 M575,105 L575,129"/>
+    </g>
+    <line x1="587" y1="117" x2="665" y2="117" stroke="#222" marker-end="url(#pc)"/>
+  </g>
+  <text x="245" y="78" text-anchor="middle">sistem</text>
+  <text x="245" y="173" text-anchor="middle">sistem</text>
+  <text x="32" y="58" font-style="italic">x₁<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="32" y="153" font-style="italic">x₂<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="340" y="58" font-style="italic">y₁<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="340" y="153" font-style="italic">y₂<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="465" y="17" text-anchor="middle" font-style="italic" fill="#d62828">α</text>
+  <text x="465" y="234" text-anchor="middle" font-style="italic" fill="#d62828">β</text>
+  <text x="675" y="125" font-style="italic">w<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+
+  <!-- ===== Spodaj: najprej utežena vsota vhodov, nato sistem ===== -->
+  <g fill="none" stroke-width="2">
+    <line x1="30" y1="320" x2="178" y2="320" stroke="#222" marker-end="url(#pc)"/>
+    <line x1="30" y1="415" x2="178" y2="415" stroke="#222" marker-end="url(#pc)"/>
+    <g stroke="#d62828">
+      <circle cx="190" cy="320" r="12"/>
+      <path d="M181.5,311.5 L198.5,328.5 M198.5,311.5 L181.5,328.5"/>
+      <line x1="190" y1="272" x2="190" y2="308" marker-end="url(#pr)"/>
+      <circle cx="190" cy="415" r="12"/>
+      <path d="M181.5,406.5 L198.5,423.5 M198.5,406.5 L181.5,423.5"/>
+      <line x1="190" y1="463" x2="190" y2="427" marker-end="url(#pr)"/>
+      <polyline points="202,320 300,320 300,355" marker-end="url(#pr)"/>
+      <polyline points="202,415 300,415 300,379" marker-end="url(#pr)"/>
+      <circle cx="300" cy="367" r="12"/>
+      <path d="M288,367 L312,367 M300,355 L300,379"/>
+    </g>
+    <line x1="312" y1="367" x2="450" y2="367" stroke="#222" marker-end="url(#pc)"/>
+    <rect x="450" y="337" width="130" height="60" stroke="#222" stroke-width="2.5"/>
+    <line x1="580" y1="367" x2="665" y2="367" stroke="#222" marker-end="url(#pc)"/>
+  </g>
+  <text x="515" y="375" text-anchor="middle">sistem</text>
+  <text x="32" y="308" font-style="italic">x₁<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="32" y="403" font-style="italic">x₂<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="190" y="267" text-anchor="middle" font-style="italic" fill="#d62828">α</text>
+  <text x="190" y="484" text-anchor="middle" font-style="italic" fill="#d62828">β</text>
+  <text x="350" y="355" font-style="italic">x<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="675" y="375" font-style="italic">y<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+
+  <!-- ===== Pogoj ===== -->
+  <rect x="500" y="215" width="270" height="78" rx="4" fill="#fde8d9" stroke="#b9a99c"/>
+  <text x="635" y="246" text-anchor="middle" font-style="italic">w<tspan font-style="normal">(</tspan>n<tspan font-style="normal">) = </tspan>y<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="635" y="278" text-anchor="middle">za linearen sistem</text>
+</svg>

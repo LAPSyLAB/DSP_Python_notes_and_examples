@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 330" width="840" height="330" font-family="'STIX Two Text', STIXGeneral, 'Latin Modern Roman', 'CMU Serif', 'Cambria Math', Cambria, 'Times New Roman', serif" font-size="22">
+  <defs>
+    <marker id="pc" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+  </defs>
+
+  <rect width="840" height="330" fill="#ffffff"/>
+
+  <g fill="none" stroke="#222" stroke-width="2">
+    <!-- zgoraj: zakasnitev, nato sistem -->
+    <line x1="25" y1="75" x2="170" y2="75" marker-end="url(#pc)"/>
+    <rect x="170" y="30" width="130" height="90" stroke="#d62828" stroke-width="2.5"/>
+    <line x1="300" y1="75" x2="450" y2="75" marker-end="url(#pc)"/>
+    <rect x="450" y="35" width="130" height="80" stroke-width="2.5"/>
+    <line x1="580" y1="75" x2="665" y2="75" marker-end="url(#pc)"/>
+
+    <!-- razvejitev -->
+    <circle cx="75" cy="75" r="3.5" fill="#222"/>
+    <polyline points="75,75 75,265 170,265" marker-end="url(#pc)"/>
+
+    <!-- spodaj: sistem, nato zakasnitev -->
+    <rect x="170" y="225" width="130" height="80" stroke-width="2.5"/>
+    <line x1="300" y1="265" x2="450" y2="265" marker-end="url(#pc)"/>
+    <rect x="450" y="220" width="130" height="90" stroke="#d62828" stroke-width="2.5"/>
+    <line x1="580" y1="265" x2="665" y2="265" marker-end="url(#pc)"/>
+  </g>
+
+  <!-- bloki -->
+  <text x="235" y="68" text-anchor="middle" fill="#d62828">zakasnitev</text>
+  <text x="235" y="98" text-anchor="middle" fill="#d62828">za <tspan font-style="italic">n</tspan>₀</text>
+  <text x="515" y="83" text-anchor="middle">sistem</text>
+  <text x="235" y="273" text-anchor="middle">sistem</text>
+  <text x="515" y="258" text-anchor="middle" fill="#d62828">zakasnitev</text>
+  <text x="515" y="288" text-anchor="middle" fill="#d62828">za <tspan font-style="italic">n</tspan>₀</text>
+
+  <!-- signali -->
+  <text x="25" y="62" font-style="italic">x<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="320" y="62" font-style="italic">x<tspan font-style="normal">(</tspan>n<tspan font-style="normal"> − </tspan>n<tspan font-style="normal">₀)</tspan></text>
+  <text x="675" y="83" font-style="italic">w<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="95" y="252" font-style="italic">x<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="345" y="252" font-style="italic">y<tspan font-style="normal">(</tspan>n<tspan font-style="normal">)</tspan></text>
+  <text x="675" y="273" font-style="italic">y<tspan font-style="normal">(</tspan>n<tspan font-style="normal"> − </tspan>n<tspan font-style="normal">₀)</tspan></text>
+
+  <!-- pogoj -->
+  <rect x="510" y="133" width="315" height="72" rx="4" fill="#fde8d9" stroke="#b9a99c"/>
+  <text x="667" y="162" text-anchor="middle" font-style="italic">w<tspan font-style="normal">(</tspan>n<tspan font-style="normal">) = </tspan>y<tspan font-style="normal">(</tspan>n<tspan font-style="normal"> − </tspan>n<tspan font-style="normal">₀)</tspan></text>
+  <text x="667" y="192" text-anchor="middle">za časovno invarianten sistem</text>
+</svg>
