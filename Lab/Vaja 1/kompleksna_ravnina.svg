@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 350" width="470" height="350" font-family="'STIX Two Text', STIXGeneral, 'Latin Modern Roman', 'CMU Serif', 'Cambria Math', Cambria, 'Times New Roman', serif">
+  <defs>
+    <marker id="os" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+    <marker id="vektor" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/>
+    </marker>
+  </defs>
+
+  <rect width="470" height="350" fill="#ffffff"/>
+
+  <!-- osi -->
+  <line x1="40" y1="290" x2="430" y2="290" stroke="#333" stroke-width="1.5" marker-end="url(#os)"/>
+  <line x1="70" y1="320" x2="70" y2="25" stroke="#333" stroke-width="1.5" marker-end="url(#os)"/>
+  <text x="420" y="314" font-size="19" fill="#333">Re</text>
+  <text x="80" y="36" font-size="19" fill="#333">Im</text>
+  <text x="52" y="310" font-size="17" fill="#333">0</text>
+
+  <!-- projekciji na osi (algebrajska oziroma kartezična oblika) -->
+  <line x1="310" y1="90" x2="310" y2="290" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="310" y1="90" x2="70" y2="90" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="304" y="314" font-size="21" font-style="italic" fill="#c0392b">a</text>
+  <text x="49" y="96" font-size="21" font-style="italic" fill="#c0392b">b</text>
+  <text x="318" y="196" font-size="17" fill="#c0392b"><tspan font-style="italic">b</tspan> = |<tspan font-style="italic">z</tspan>| sin <tspan font-style="italic">φ</tspan></text>
+  <text x="150" y="80" font-size="17" fill="#c0392b"><tspan font-style="italic">a</tspan> = |<tspan font-style="italic">z</tspan>| cos <tspan font-style="italic">φ</tspan></text>
+
+  <!-- vektor (polarna oblika) -->
+  <line x1="70" y1="290" x2="306" y2="93" stroke="#1f5fbf" stroke-width="2.5" marker-end="url(#vektor)"/>
+  <text x="166" y="178" font-size="21" fill="#1f5fbf" transform="rotate(-39.8 166 178)">|<tspan font-style="italic">z</tspan>|</text>
+
+  <!-- kot -->
+  <path d="M 140 290 A 70 70 0 0 0 123.8 245.2" fill="none" stroke="#1f5fbf" stroke-width="1.5"/>
+  <text x="148" y="276" font-size="22" font-style="italic" fill="#1f5fbf">φ</text>
+
+  <!-- točka z -->
+  <circle cx="310" cy="90" r="5" fill="#333"/>
+  <text x="322" y="66" font-size="20" fill="#333"><tspan font-style="italic">z</tspan> = <tspan font-style="italic" fill="#c0392b">a</tspan> + <tspan font-style="italic" fill="#c0392b">jb</tspan></text>
+  <text x="336" y="92" font-size="20" fill="#333">= <tspan fill="#1f5fbf">|<tspan font-style="italic">z</tspan>| <tspan font-style="italic">e</tspan><tspan font-size="14" dy="-8" font-style="italic">jφ</tspan></tspan></text>
+</svg>
